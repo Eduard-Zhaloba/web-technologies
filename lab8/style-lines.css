@@ -1,0 +1,98 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+
+:root {
+	--bg-page: #fdf7f7;
+	--bg-block: #ffffff;
+	--border-color: #e74c3c;
+	--text-color: #333333;
+	--grid-gap: 12px;
+}
+
+body {
+	background-color: var(--bg-page);
+	font-family: sans-serif;
+	color: var(--text-color);
+	padding: 15px;
+}
+
+
+.header {
+	grid-area: header;
+}
+
+.navigation {
+	grid-area: navigation;
+}
+
+.main {
+	grid-area: main;
+}
+
+.sidebar {
+	grid-area: sidebar;
+}
+
+.ads {
+	grid-area: ads;
+}
+
+.footer {
+	grid-area: footer;
+}
+
+.layout > * {
+	background-color: var(--bg-block);
+	border: 2px solid var(--border-color);
+	border-radius: 4px;
+	padding: 12px 15px;
+	font-size: 0.9rem;
+}
+
+
+.layout {
+	display: grid;
+	min-height: calc(100vh - 30px);
+	gap: var(--grid-gap);
+	grid-template-columns: 1fr;
+	grid-template-rows: auto auto 1fr auto auto auto;
+	grid-template-areas:
+		"header"
+		"navigation"
+		"main"
+		"sidebar"
+		"ads"
+		"footer";
+}
+
+
+@media (min-width: 576px) {
+	.layout {
+		grid-template-columns: 200px 1fr;
+		grid-template-rows: auto auto 1fr auto;
+		grid-template-areas:
+			"header     header"
+			"navigation navigation"
+			"sidebar    main"
+			"ads        footer";
+	}
+}
+
+
+@media (min-width: 992px) {
+	.layout {
+		grid-template-columns: 200px 1fr 200px;
+		grid-template-rows: auto auto 1fr auto;
+		grid-template-areas:
+			"header  header     header"
+			"sidebar navigation ads"
+			"sidebar main       ads"
+			"footer  footer     footer";
+	}
+}

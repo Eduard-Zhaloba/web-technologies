@@ -1,0 +1,41 @@
+* {
+	font-family: Arial;
+	font-size: 20px;
+}
+
+p {
+	color: green;
+	text-align: center;
+}
+
+div {
+	text-align: justify;
+}
+
+.red-text {
+	color: red;
+}
+
+.no-wrap {
+	white-space: nowrap;
+}
+
+#bold-italic-text {
+	font-style: italic;
+	font-weight: bold;
+}
+
+.text-shadow-class {
+	text-shadow: 5px -5px 3px #cf6700;
+}
+
+.block-decoration {
+	text-decoration: line-through;
+	text-transform: uppercase;
+	text-indent: 50px;
+}
+
+.block-spacing {
+	letter-spacing: 30px;
+	word-spacing: 50px;
+}

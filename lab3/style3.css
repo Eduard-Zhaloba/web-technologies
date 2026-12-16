@@ -1,0 +1,29 @@
+ul a {
+	color: purple;
+	text-decoration: none;
+}
+
+ul.main-menu > li > a {
+	color: green;
+}
+
+.berries-list {
+	list-style-type: square;
+}
+
+
+.veg-list {
+	list-style-image: url('check.png');
+}
+
+ul ul {
+	list-style-type: none;
+}
+
+.berries-list a {
+	text-decoration: none;
+}
+
+ol {
+	list-style-position: inside;
+}

@@ -1,0 +1,73 @@
+body {
+	background-color: #fff5ed;
+	font-family: Arial;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+}
+
+
+.recipe-box {
+	border: 1.5px solid #6b63d6;
+	padding: 30px 50px;
+	background-color: #ffffff;
+	width: 1200px;
+	box-sizing: border-box;
+}
+
+
+#recipe-title {
+	color: #e53935;
+	text-align: center;
+	font-size: 28px;
+	margin-bottom: 25px;
+}
+
+
+.section-subtitle {
+	font-style: italic;
+	text-align: center;
+	font-size: 20px;
+	margin-bottom: 15px;
+	padding-bottom: 8px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.ingredients-list {
+	list-style-type: none;
+	text-align: center;
+	padding: 0;
+	line-height: 1.8;
+	font-size: 16px;
+}
+
+
+.line-through {
+	text-decoration: line-through;
+	color: #777;
+}
+
+
+.highlight {
+	background-color: #ffeb3b;
+	padding: 0 3px;
+}
+
+.green-divider {
+	border: none;
+	height: 4px;
+	background-color: #2e7d32;
+	width: 100%;
+	margin: 25px 0;
+}
+
+.recipe-note {
+	font-style: italic;
+	font-family: "Courier New", monospace;
+	text-align: center;
+	font-size: 18px;
+	color: #111;
+}

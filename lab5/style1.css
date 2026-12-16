@@ -1,0 +1,104 @@
+ul, li {
+	margin: 0;
+	padding: 0;
+	list-style: none !important;
+}
+
+.main-card {
+	background-color: rgb(255, 165, 0);
+	width: 500px;
+	padding: 20px;
+	font-family: sans-serif;
+}
+
+	.main-card > h1 {
+		color: #ffffff;
+		font-size: 25px;
+		font-weight: 900;
+		margin-top: 0;
+		margin-bottom: 10px;
+	}
+
+
+.level-1 {
+	background-color: rgb(103, 158, 128);
+	padding: 10px;
+}
+
+
+	.level-1 > li {
+		margin-bottom: 15px;
+	}
+
+		.level-1 > li:last-child {
+			margin-bottom: 0;
+		}
+
+		.level-1 > li > span {
+			display: inline-block;
+			background-color: rgb(199, 124, 106);
+			color: #ffffff;
+			font-size: 20px;
+			font-weight: 700;
+			padding: 10px 20px;
+			margin-bottom: 10px;
+		}
+
+
+.level-2 {
+	background-color: rgb(153, 180, 102);
+	padding: 10px 20px 10px 10px;
+}
+
+	.level-2 > li {
+		background-repeat: no-repeat;
+		background-position: 10px center; 
+		background-size: 26px 26px; 
+		padding-left: 45px; 
+		margin-bottom: 10px;
+		font-style: italic;
+		font-size: 18px;
+	}
+
+		.level-2 > li:last-child {
+			margin-bottom: 0;
+		}
+
+		.level-2 > li > span {
+			display: inline-block;
+			background-color: rgb(218, 106, 32);
+			color: #ffffff;
+			padding: 8px 18px;
+		}
+
+li.item-route {
+	background-image: url("icons/route.png");
+}
+
+li.item-ticket {
+	background-image: url("icons/ticket.png");
+}
+
+li.item-hotel {
+	background-image: url("icons/hotel.png");
+}
+
+li.item-car {
+	background-image: url("icons/car.png");
+}
+
+li.item-bar {
+	background-image: url("icons/bar.png");
+}
+
+li.item-casino {
+	background-image: url("icons/casino.png");
+}
+
+li.item-museum {
+	background-image: url("icons/museum.png");
+}
+
+li.item-festival {
+	background-image: url("icons/festival.png");
+}

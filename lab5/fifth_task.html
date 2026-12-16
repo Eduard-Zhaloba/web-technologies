@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<title>Лабораторна робота №5 - Завдання 5</title>
+	<link rel="stylesheet" href="style5.css">
+</head>
+<body>
+	<section>
+		<h2>1. Властивість box-sizing</h2>
+		<div class="box-sizing-container content-box-demo">
+			<strong>content-box</strong><br>
+			Загальна ширина: 350px (300 + 2*20 + 2*5)
+		</div>
+		<div class="box-sizing-container border-box-demo">
+			<strong>border-box</strong><br>
+			Загальна ширина: 300px
+		</div>
+	</section>
+	<section>
+		<h2>2. Властивість overflow</h2>
+		<div class="box-overflow visible">
+			<strong>overflow: visible;</strong><br>
+			Цей текст дуже довгий і він виходить за межі блоку, оскільки значення visible не приховує переповнення і воно стає видимим за межами рамки.
+		</div>
+		<div class="box-overflow hidden">
+			<strong>overflow: hidden;</strong><br>
+			Цей текст дуже довгий і він буде обрізаний та повністю прихований, бо все, що виходить за межі блоку, стає невидимим.
+		</div>
+		<div class="box-overflow scroll">
+			<strong>overflow: scroll;</strong><br>
+			Цей текст дуже довгий і тут завжди примусово з'являються смуги прокрутки (як вертикальна, так і горизонтальна).
+		</div>
+		<div class="box-overflow auto">
+			<strong>overflow: auto;</strong><br>
+			Цей текст дуже довгий і тут смуга прокрутки з'являється автоматично лише тоді, коли текст дійсно не поміщається у задану висоту блоку.
+		</div>
+	</section>
+
+	<section>
+		<h2>3. Горизонтальне меню та display</h2>
+		<nav>
+			<ul class="menu">
+				<li><a href="#">Головна</a></li>
+				<li><a href="#">Новини</a></li>
+				<li><a href="#">Статті</a></li>
+				<li class="hidden-item"><a href="#">Архів</a></li>
+				<li><a href="#">Контакти</a></li>
+			</ul>
+		</nav>
+	</section>
+
+	<br>
+	<p style="text-align: center;"><a href="first_task.html">Повернутись на головну</a></p>
+
+</body>
+</html>
